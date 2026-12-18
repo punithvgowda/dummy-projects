@@ -15,6 +15,9 @@ class binary{
             }
             return -1;
         }
+        public int randomanswer(){
+            return 1;
+        }
      public static  void main(String args[]){
         System.out.println(" hi good morning everyone");
         int[] arr={1,2,3,4,5};
@@ -23,5 +26,6 @@ class binary{
         System.out.println(b.binarysearch(arr,target));
         System.out.println(b.binarysearch(arr,10));
         System.out.println(b.binarysearch(arr,1));
+        System.out.println(b.binarysearch(arr,12));
      }
 }
