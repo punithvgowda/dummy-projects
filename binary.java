@@ -23,5 +23,6 @@ class binary{
         System.out.println(b.binarysearch(arr,target));
         System.out.println(b.binarysearch(arr,10));
         System.out.println(b.binarysearch(arr,1));
+        System.out.println(b.binarysearch(arr,12));
      }
 }
